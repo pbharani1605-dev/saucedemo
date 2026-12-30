@@ -1,0 +1,129 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>4/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Dec 28 07:19:22 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>131 seconds (131267 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='practice.testng.AddProductToCartTest.addProduct()'><b>addProduct</b><br>Test class: practice.testng.AddProductToCartTest<br/>
+<a href="#Output-2139168000" onClick='toggleBox("Output-2139168000", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2139168000" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2139168000">
+product added successfully<br/>
+</div>
+</td>
+<td></td>
+<td>1</td>
+<td>practice.testng.AddProductToCartTest@55fe41ea</td></tr>
+<tr>
+<td title='practice.testng.RemoveProductFromCartTest.removeProduct()'><b>removeProduct</b><br>Test class: practice.testng.RemoveProductFromCartTest<br/>
+<a href="#Output-1081253633" onClick='toggleBox("Output-1081253633", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1081253633" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1081253633">
+added<br/>
+removed<br/>
+</div>
+</td>
+<td></td>
+<td>40</td>
+<td>practice.testng.RemoveProductFromCartTest@3a52dba3</td></tr>
+<tr>
+<td title='practice.testng.SortAtoZtest.sortingAtoZ()'><b>sortingAtoZ</b><br>Test class: practice.testng.SortAtoZtest<br/>
+<a href="#Output-1957282992" onClick='toggleBox("Output-1957282992", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1957282992" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1957282992">
+products sorted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>20</td>
+<td>practice.testng.SortAtoZtest@2aceadd4</td></tr>
+<tr>
+<td title='practice.testng.ChechoutTest.checkOut()'><b>checkOut</b><br>Test class: practice.testng.ChechoutTest<br/>
+<a href="#Output-1768639125" onClick='toggleBox("Output-1768639125", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1768639125" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1768639125">
+ checkout is successful<br/>
+</div>
+</td>
+<td></td>
+<td>6</td>
+<td>practice.testng.ChechoutTest@24aed80c</td></tr>
+</table><p>
+</body>
+</html>
