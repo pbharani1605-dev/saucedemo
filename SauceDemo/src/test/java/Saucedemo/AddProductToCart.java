@@ -58,6 +58,7 @@ public class AddProductToCart {
        {
     	   System.out.println("FAIL:product is not added to cart");
        }
+		//the dode is updated
 	}
 
 }
